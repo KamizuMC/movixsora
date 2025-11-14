@@ -1,0 +1,17 @@
+{
+  "sourceName": "Movix",
+  "iconUrl": "https://movix.club/favicon.ico",
+  "author": {
+    "name": "Kamizu",
+    "icon": "https://i.ibb.co/nsxZ7jRG/bleach-tosen-pfp.jpg"
+  },
+  "version": "1.0.0",
+  "language": "Français",
+  "streamType": "HLS",
+  "quality": "1080p",
+  "baseUrl": "https://movix.club",
+  "searchBaseUrl": "https://movix.club/search?q=%s",
+  "scriptUrl": "https://drive.google.com/drive/folders/1z6DQJ6donko3LH9SbQ3VQKJ2AQ4cW9Um?usp=drive_link/movix.js",
+  "asyncJS": true,
+  "type": "movies"
+}
